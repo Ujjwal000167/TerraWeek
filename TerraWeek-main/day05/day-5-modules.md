@@ -145,9 +145,7 @@ reusability - Cleaner modules
 Downloads remote/registry modules - Creates `.terraform/` - Creates
 `.terraform.lock.hcl`
 
-<img width="576" height="367" alt="image" src="https://github.com/user-attachments/assets/ff14a64d-eae6-4d14-b8fb-857dacef472c" />
 
-<img width="954" height="107" alt="image" src="https://github.com/user-attachments/assets/58eb781e-a80e-4db0-bf46-620a1df3b163" />
 
 <img width="1059" height="268" alt="image" src="https://github.com/user-attachments/assets/65cb83e8-664b-4df8-8caa-5e3624ce6e8f" />
 
@@ -190,16 +188,13 @@ version = ">= 5.0"
 version = "< 6.0"
 ```
 
-<img width="604" height="189" alt="image" src="https://github.com/user-attachments/assets/ee3b972f-ff97-429b-8dca-a445134e73d4" />
 
-
-### Git Tag
 
 ``` hcl
 source = "git::https://github.com/org/repo.git//modules/vpc?ref=v1.2.0"
 ```
 
-<img width="801" height="481" alt="image" src="https://github.com/user-attachments/assets/ab7ee8e0-04bb-4061-bdcd-00fc383c582b" />
+
 
 
 
@@ -209,7 +204,7 @@ source = "git::https://github.com/org/repo.git//modules/vpc?ref=v1.2.0"
 source = "git::https://github.com/org/repo.git//modules/vpc?ref=<full-commit-sha>"
 ```
 
-<img width="978" height="517" alt="image" src="https://github.com/user-attachments/assets/3749707a-2e89-4235-9f40-3a652df930a4" />
+
 
 
 Using a full commit SHA is the most reproducible because it is
