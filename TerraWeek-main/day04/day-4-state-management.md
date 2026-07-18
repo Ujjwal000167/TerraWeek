@@ -87,32 +87,32 @@ Modern Terraform automatically refreshes state during `plan` and `apply`.
 Lists all resources Terraform manages.
 
 
-<img width="365" height="45" alt="image" src="https://github.com/user-attachments/assets/08f65c6a-a9bc-4b35-8c63-8a3b4eacd494" />
+
 
 
 ### `terraform state show <resource>`
 Shows all stored attributes for one resource.
 
-<img width="460" height="105" alt="image" src="https://github.com/user-attachments/assets/0389e579-96af-4c6f-a2f1-12905d482ef4" />
+
 
 
 ### `terraform state mv <src> <dest>`
 Renames or moves a resource in state without recreating infrastructure.
 
-<img width="623" height="199" alt="image" src="https://github.com/user-attachments/assets/2c5872b3-dade-400d-b89d-8211c73a6bd4" />
+
 
 
 ### `terraform state rm <resource>`
 Removes a resource from state without deleting the real resource.
 
 
-<img width="298" height="100" alt="image" src="https://github.com/user-attachments/assets/1bfe9841-7d26-4951-9234-2a64580e4d08" />
+
 
 
 ### `terraform show`
 Displays the current state in a human-readable format.
 
-<img width="483" height="101" alt="image" src="https://github.com/user-attachments/assets/43a5bf7e-a542-4a7e-bdf9-a75e83de0f4a" />
+
 
 
 ## Import Existing Resources (Terraform 1.5+)
@@ -126,7 +126,6 @@ import {
 }
 ```
 
-<img width="701" height="660" alt="image" src="https://github.com/user-attachments/assets/1197e609-99cf-4783-a7bc-747fa4908a31" />
 
 
 Generate configuration:
